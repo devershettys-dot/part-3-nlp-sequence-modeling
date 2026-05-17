@@ -1,0 +1,11 @@
+                                                                  Message True_Label LR_TF-IDF     LSTM
+I need information about the payment process. My ticket number is 7873...    neutral   neutral  neutral
+I need help finding the invoice for my last order. Please respond as s...    neutral   neutral  neutral
+             Great service and clear communication from the support team.   positive  positive positive
+           I am satisfied with the plan and would recommend it to others.   positive  positive positive
+           I am satisfied with the plan and would recommend it to others.   positive  positive positive
+The response from the team was helpful and professional. My ticket num...   positive  positive positive
+         I have raised multiple tickets but nobody has fixed the problem.   negative  negative negative
+         I have raised multiple tickets but nobody has fixed the problem.   negative  negative negative
+                              The refund process was fast and convenient.   positive  positive positive
+Please tell me how to update my account details. My ticket number is 6...    neutral   neutral  neutral
